@@ -1,0 +1,44 @@
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-container {
+  display: flex;
+  animation: scroll 15s infinite linear; /* Adjust speed here */
+}
+
+.slider-item {
+  flex: 0 0 auto;  /* Prevent images from shrinking */
+  margin-right: 10px;  /* Optional, space between images */
+}
+
+.slider-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);  /* Start at the beginning */
+  }
+  100% {
+    transform: translateX(-100%);  /* Scroll to the left by 100% */
+  }
+}
+
+img{
+  margin: 30px 40px;
+  object-fit: contain;
+  max-width: 300px;
+
+}
+
+section{
+  height: 20vh;
+  margin: 40px 0px;
+}
+
+

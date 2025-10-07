@@ -1,0 +1,225 @@
+li a{
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111;
+  margin: 0px 20px;
+  transition: 0.5s;
+
+}
+li a:hover{
+  color: #111;
+}
+.container-fluid .navbar-brand{
+  color: #111;
+  padding: 0px 20px;
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.search-input {
+  display: none;
+  padding: 8px 10px;
+  font-size: 16px;
+  width: 0;
+  border: 1px solid #ccc;
+  transition: width 0.3s ease;
+}
+
+.search-input.active {
+  display: inline-block;
+  width: 200px; /* Adjust width as needed */
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.search-icon:focus {
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.search-icon:hover {
+  opacity: 0.7;
+}
+
+button{
+  color: #fff;
+  margin: 0px 20px;
+}
+
+input{
+  border-radius: 50px;
+  background-color: transparent;
+  box-shadow: 0.2px 0.2px 1px #fff;
+}
+
+/* Default navbar style */
+.navbar {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* When the navbar is scrolled, change the background to white */
+.navbar.scrolled {
+  background-color: #e6e4e4 !important; /* Force white background */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Light shadow */
+  color: #333; /* Dark text color */
+}
+
+/* Ensure the navbar brand and links are dark on scroll */
+.navbar.scrolled .navbar-brand,
+.navbar.scrolled .nav-link {
+  color: #333 !important; /* Dark text color */
+}
+
+/* Default navbar text color (before scrolling) */
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #fff; /* White text color */
+}
+
+/* Ensure search icon color changes */
+.navbar.scrolled .search-icon {
+  color: #333 !important; /* Dark search icon color */
+}
+
+/* Search icon hover effect */
+.search-icon:hover {
+  opacity: 0.7;
+}
+
+/* Search input */
+.search-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.search-input {
+  display: none;
+  padding: 8px 10px;
+  font-size: 16px;
+  width: 0;
+  border: 1px solid #ccc;
+  transition: width 0.3s ease;
+}
+
+.search-input.active {
+  display: inline-block;
+  width: 200px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.search-icon:focus {
+  outline: none;
+}
+
+.search-icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+/* Default Navbar Style (Already in place for desktop) */
+.navbar {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* When the navbar is scrolled, change the background to white */
+.navbar.scrolled {
+  background-color: #fff !important; /* White background when scrolled */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Light shadow */
+  color: #333; /* Dark text color */
+}
+
+/* Ensure the navbar brand and links are dark on scroll */
+.navbar.scrolled .navbar-brand,
+.navbar.scrolled .nav-link {
+  color: #333 !important; /* Dark text color */
+}
+
+/* Default navbar text color (before scrolling) */
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #fff; /* White text color */
+}
+
+/* Ensure search icon color changes */
+.navbar.scrolled .search-icon {
+  color: #333 !important; /* Dark search icon color */
+}
+
+/* Mobile Navbar Styling */
+@media (max-width: 768px) {
+  .navbar {
+    background-color: #000 !important; /* Black background on mobile */
+    color: #fff !important; /* White text color on mobile */
+  }
+
+  .navbar .navbar-brand,
+  .navbar .nav-link {
+    color: #111 !important; /* White text color for brand and links */
+  }
+
+  .navbar .search-icon {
+    color: #fff !important; /* White search icon color */
+  }
+
+  .navbar.scrolled {
+    background-color: #000 !important; /* Ensure black background even when scrolled */
+  }
+
+  .navbar.scrolled .navbar-brand,
+  .navbar.scrolled .nav-link {
+    color: #fff !important; /* White color when scrolled */
+  }
+
+  /* Ensure that the search input icon and placeholder color is also white */
+  .navbar.scrolled .search-input {
+    border-color: #fff;
+  }
+
+  .navbar-toggler-icon{
+    color: #fff !important;
+  }
+
+  .search-input::placeholder {
+    color: #fff;
+  }
+
+  /* Navbar links hover effect (Optional) */
+  .navbar .nav-link:hover {
+    color: #f1f1f1; /* Lighter text color on hover */
+  }
+}
+
+.navbar {
+  background-color: rgb(10, 18, 24) !important;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  color: #fff !important;
+  box-shadow: 10px 10px 20px rgb(13,21,28);
+ border: none !important;
+}

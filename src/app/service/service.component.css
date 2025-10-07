@@ -1,0 +1,11 @@
+.banner-section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  color: #fff;
+  background: #111;
+  border-bottom: 1px solid #ddd;
+  overflow: hidden;
+}

@@ -1,0 +1,15 @@
+<section class="slider">
+  <div class="slider-user">
+    <div class="slider-container">
+      <div *ngFor="let image of images" class="slider-item">
+        <img [src]="image" alt="Image" class="slider-image">
+      </div>
+
+      <!-- Duplicate images for seamless looping -->
+      <div *ngFor="let image of images" class="slider-item">
+        <img [src]="image" alt="Image" class="slider-image">
+      </div>
+    </div>
+  </div>
+</section>
+

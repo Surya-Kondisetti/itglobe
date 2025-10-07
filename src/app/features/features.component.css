@@ -1,0 +1,11 @@
+.banner-section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  color: #fff;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  border-bottom: 1px solid #ddd;
+  overflow: hidden;
+}
